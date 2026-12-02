@@ -1,11 +1,24 @@
 # Everyday_System_Learners
-Open-source AI scripting, storyboarding, and animation workflows for creating free educational videos about overlooked everyday systems—from local power grids and water infrastructure to household engineering.
-Everyday Systems Explainers is an open-source educational video initiative and creator toolkit focused on the invisible infrastructure, engineering, and everyday objects people rely on without noticing.
 
-What’s inside this repository:
+An open-source, data-driven video compiler that turns structured JSON storyboards into narrated, captioned educational explainer videos about overlooked everyday systems—from local power grids and water infrastructure to household engineering.
 
-Research & Scripting Prompts: Structured AI workflows that break down complex technical topics into accurate, jargon-free scripts.
+## Repository Structure
+- `build_video.py` — End-to-end CLI compiler that synthesizes voiceover audio, times animations, generates `.srt` subtitles, and exports the final `.mp4`.
+- `visuals/diagram_scene.py` — Dynamic **Manim Community** scene renderer that builds and paces system flow diagrams directly from JSON data.
+- `prompts/episode-json.md` — Structured LLM prompt template for converting everyday technical topics into scene-by-scene JSON storyboards.
+- `examples/01-circuit-breaker/episode.json` — Ready-to-run sample episode explaining how a home circuit breaker trips during an overload.
 
-Visual Storyboards & Code: Reusable animation templates and diagram scripts (including Python/Manim and web visuals) designed to make clear visual explanations fast and affordable to produce.
+## Quickstart
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Compile the sample episode:
+   ```bash
+   python build_video.py examples/01-circuit-breaker/episode.json
+   ```
 
-Open Educational Library: Free, bite-sized video lessons and source files that other independent educators can adapt or translate for their own communities.
+Your finished, subtitled video will be saved to `output/episode.mp4`.
+
+## License
+Released under the [MIT License](LICENSE). Anyone is free to reuse, remix, or translate these workflows for educational content.
