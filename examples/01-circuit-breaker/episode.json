@@ -1,0 +1,38 @@
+{
+  "title": "How a Circuit Breaker Prevents House Fires",
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "heading": "Why Power Suddenly Cuts Out",
+      "narration": "Ever run a microwave and a space heater at the same time and hear a sharp click as the power dies?",
+      "nodes": ["220V Mains", "Breaker Panel", "Kitchen Outlets"],
+      "highlight_index": 2,
+      "alert": false,
+      "footer": "Too many high-watt appliances"
+    },
+    {
+      "heading": "Hidden Heat Inside Wall Wires",
+      "narration": "Pulling thirty-five amps through thin copper wires creates intense heat behind your walls before you ever smell smoke.",
+      "nodes": ["35A Overload", "Copper Wiring", "Thermal Buildup"],
+      "highlight_index": 1,
+      "alert": true,
+      "footer": "Excess current = dangerous heat"
+    },
+    {
+      "heading": "The Bimetallic Strip Failsafe",
+      "narration": "Inside your breaker, two bonded metals expand at different speeds when heated, forcing the strip to physically bend upward.",
+      "nodes": ["Brass Layer", "Steel Layer", "Upward Bend"],
+      "highlight_index": 2,
+      "alert": true,
+      "footer": "Thermal expansion triggers motion"
+    },
+    {
+      "heading": "Instant Mechanical Cutoff",
+      "narration": "That bend trips a spring-loaded latch that snaps the circuit open in milliseconds—stopping a fire before it starts.",
+      "nodes": ["Latch Released", "Contact Open", "Zero Current"],
+      "highlight_index": 1,
+      "alert": false,
+      "footer": "Resettable physical protection"
+    }
+  ]
+}
